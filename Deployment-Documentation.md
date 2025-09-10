@@ -11,7 +11,7 @@ Extract all and choose folder for contents.
 # Run Project in Visual Studio Code
 
 1. Activate Virtual Environment
-* Go to soccer-tracker\backend and use command `.\venv\Scripts\activate`
+* Go to `soccer-tracker\backend` and use command `.\venv\Scripts\activate`
 
 2. Run backend from root `soccer-tracker`
 * `uvicorn backend.main:app --reload`
