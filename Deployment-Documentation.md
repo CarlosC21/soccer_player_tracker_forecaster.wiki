@@ -10,20 +10,18 @@ Extract all and choose folder for contents.
 
 # Run Project in Visual Studio Code
 
-1. Paste Earnings Call in:
-* Earnings_Call_Analyzer/data/transcripts 
-* Use same .txt file present
-* Follow format: ticker_quarter_month_day_year.txt
+1. Activate Virtual Environment
+* Go to soccer-tracker\backend and use command `.\venv\Scripts\activate`
 
-2. Provide Earnings Day with respective Ticker in:
-* Earnings_Call_Analyzer/data/earnings_dates.csv
+2. Run backend from root `soccer-tracker`
+* `uvicorn backend.main:app --reload`
 
-3. To Execute scripts change directory to:
-* `cd to Earnings_Call_analyzer`
-* execute `python src\enhanced_parse_transcripts.py`
-* execute `python src/price_data_collector.py`
-* execute `python src/sentiment_transcript.py`
-* execute `python src\generate_pdf.py`
+3. Run frontend from `soccer-tracker\frontend`
+* use command `npm start`
 
-4. Final Report PDF generated in root: final_report.pdf
-* Open in File Explorer to Analyze Results
+4. Test Project
+* Create/Edit/Delete Players
+* Go to player details to find stats
+* Add/Edit/Delete stats 
+* Analyze Predictions for Injuries/Investments
+* Compare to rest of team
