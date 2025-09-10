@@ -24,7 +24,7 @@ Extract all and choose folder for contents.
 5. Backend should run on `http://127.0.0.1:8000/docs`
 * docs allows you to test all CRUD functionalities with Swagger UI
 
-4. Test Project
+6. Test Project
 * Create/Edit/Delete Players
 * Go to player details to find stats
 * Add/Edit/Delete stats 
