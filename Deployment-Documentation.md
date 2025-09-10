@@ -2,7 +2,7 @@
 
 Download the latest release from the following link. Go to the `.zip`:
 
-[Find Zip Here](https://github.com/CarlosC21/Earnings_Call_Analyzer/releases/tag/v1.0.0)
+[Find Zip Here](https://github.com/CarlosC21/soccer_player_tracker_forecaster/releases/tag/v1.0.0)
 
 # Extract the Program 
 
